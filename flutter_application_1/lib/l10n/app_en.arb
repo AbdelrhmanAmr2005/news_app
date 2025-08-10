@@ -1,0 +1,12 @@
+{
+    "news_app":"News App",
+    "go_to_home":"Go To Home",
+    "language":"Language",
+    "theme":"Theme",
+    "general": "General",
+    "arabic":"Arabic",
+    "english":"English",
+    "dark":"Dark",
+    "light":"Light"
+
+}
